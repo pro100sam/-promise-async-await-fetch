@@ -1,0 +1,33 @@
+:root {
+  --c1: rgb(221, 153, 153);
+  --c2: rgb(157, 127, 206);
+}
+
+* {
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.wrapper {
+  margin-top: 100px;
+}
+
+.forward {
+  background-color: var(--c1);
+}
+
+.back {
+  background-color: var(--c2);
+}
+
+.paginationPage {
+  display: inline-block;
+}
+
+.loader {
+  visibility: hidden;
+}
+
+.hiddenImg {
+  display: none;
+}
